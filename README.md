@@ -7,6 +7,17 @@
 ### ML
 - [Pushing the Limits of Large Language Model Quantization
 via the Linearity Theorem](https://arxiv.org/pdf/2411.17525)
+- [Awesome-Self-Evolving-Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents)
+- [Awesome-Efficient-Arch](https://github.com/weigao266/Awesome-Efficient-Arch)
+  
+#### CV models
+- [DINOv3](https://github.com/facebookresearch/dinov3)
+### Datas
+- [RecSys VK-LSVD: Large Short-Video Dataset](https://huggingface.co/datasets/deepvk/VK-LSVD)
+- [RecSys Yambda-5B от команды Яндекса](https://huggingface.co/blog/avi81/open-datasets-and-tools-an-overview-for-hugging-fa)
+### SQL
+- [sql-ultimate-course](https://github.com/DataWithBaraa/sql-ultimate-course)
+
 ### Algorithms
 - [The Algorithms](https://github.com/TheAlgorithms)
 - [Algorithms visualization](https://visualgo.net/en)
@@ -20,3 +31,5 @@ via the Linearity Theorem](https://arxiv.org/pdf/2411.17525)
 - [Design resources for developers](https://github.com/bradtraversy/design-resources-for-developers)
 - [Build your own x (re-creating our favorite tech.)](https://github.com/codecrafters-io/build-your-own-x)
 - [Awesome Quantum Machine Learning](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning)
+- [List of Free Learning Resources In Many Languages](https://github.com/EbookFoundation/free-programming-books)
+- [A to Z Resources for Students](https://github.com/dipakkr/A-to-Z-Resources-for-Students)
